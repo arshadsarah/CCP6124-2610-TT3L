@@ -1,0 +1,58 @@
+HOW TO RUN THE C++ VM PROGRAM ON WINDOWS COMMAND PROMPT
+
+1. Put these files in one folder:
+
+TT3L_GE.cpp
+sample.asm
+
+Example folder:
+Desktop\TT3L_GE
+
+2. Open Command Prompt.
+
+Press Windows key + R, type cmd, then press Enter.
+
+3. Go to the project folder.
+
+If the folder is on Desktop, copy and paste this:
+
+cd Desktop\TT3L_GE
+
+4. Check that the files are there:
+
+dir
+
+You should see:
+
+TT3L_GE.cpp
+sample.asm
+
+5. Compile the program:
+
+g++ TT3L_GE.cpp -o vm.exe
+
+6. Run the program:
+
+vm.exe
+
+If that does not work, use:
+
+.\vm.exe
+
+7. When the program asks, type these:
+
+Enter asm file name: sample.asm
+Enter output file name: output.txt
+Show step by step trace? (y/n): y
+
+8. To view the output file:
+
+type output.txt
+
+IMPORTANT:
+Do not use sample.asm as the output file name, because it will overwrite the assembly file.
+
+If Windows says:
+'g++' is not recognized
+
+then g++ is not installed or not added to PATH. Install MinGW-w64 or use the compiler from your IDE.
